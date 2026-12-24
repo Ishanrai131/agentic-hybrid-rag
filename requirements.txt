@@ -1,0 +1,11 @@
+fastapi
+uvicorn
+pydantic
+pypdf
+rank_bm25
+faiss-cpu==1.9.0.post1
+fastembed
+httpx
+groq
+python-dotenv
+pytest
